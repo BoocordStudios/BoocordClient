@@ -16,10 +16,12 @@ must be able to make an informed decision before running an unsigned build.
 - [x] CI, CodeQL, dependency-review, and secret-scanning workflows use minimum
       permissions and pin actions to commit SHAs.
 - [x] `npm audit --package-lock-only --omit=dev` reports no unresolved high or
-      critical runtime risks. Status on 2026-11-16: **met** (0 findings).
+      critical runtime risks. Status on 2026-12-14: **met** (0 findings).
 - [x] `npm audit --package-lock-only --audit-level=high` reports no unresolved
       high or critical findings in the packaged Electron runtime or build
-      tooling. Status on 2026-11-17: **met** (0 findings at any severity).
+      tooling. Status on 2026-12-14: **met** (10 moderate findings from
+      `glob` in the build tools). The build uses a `tar` 8.x override
+      until the upstream packages update their 7.x dependency ranges.
       `minimatch` 9.x/10.x in the `electron-builder` build tooling is
       overridden to 11.x; packaged file selection was verified to be
       unchanged.

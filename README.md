@@ -84,8 +84,8 @@ subject to the licenses and terms of their respective projects.
 ## Security status
 
 The source is automatically checked for syntax errors, secrets, and known
-vulnerabilities. The runtime and build dependency trees currently have no
-known audit findings. The current status is documented in
+vulnerabilities. The production dependency audit is clean. The full audit
+reports moderate findings in build tools that depend on `glob`. See
 [.github/OPEN_SOURCE_CHECKLIST.md](.github/OPEN_SOURCE_CHECKLIST.md).
 
 Since 1.0.5 the launcher mitigates the "minecraft2shell" FreeType font exploit
