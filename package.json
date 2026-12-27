@@ -1,6 +1,6 @@
 {
   "name": "boocord-client-launcher",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "description": "Independent Windows launcher for a Fabric-based Minecraft client.",
   "main": "src/main.js",
   "author": "Boocord Studios",

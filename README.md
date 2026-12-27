@@ -85,7 +85,7 @@ subject to the licenses and terms of their respective projects.
 
 The source is automatically checked for syntax errors, secrets, and known
 vulnerabilities. The production dependency audit is clean. The full audit
-reports moderate findings in build tools that depend on `glob`. See
+reports moderate findings in build tools that depend on `semver`. See
 [.github/OPEN_SOURCE_CHECKLIST.md](.github/OPEN_SOURCE_CHECKLIST.md).
 
 Since 1.0.5 the launcher mitigates the "minecraft2shell" FreeType font exploit
