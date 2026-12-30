@@ -23,8 +23,8 @@ async function readProfileVersion(t, prepare = async () => {}) {
 }
 
 test("new profiles start on the manifest default Minecraft version", async (t) => {
-  assert.equal(manifest.minecraftVersion, "26.2");
-  assert.equal(await readProfileVersion(t), "26.2");
+  assert.equal(manifest.minecraftVersion, "26.3");
+  assert.equal(await readProfileVersion(t), "26.3");
 });
 
 test("profiles with a saved Minecraft version keep it", async (t) => {

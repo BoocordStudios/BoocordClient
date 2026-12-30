@@ -3,7 +3,7 @@
   "launcherName": "Boocord Client",
   "runtimeDirectory": "runtime",
   "instanceDirectory": "instance",
-  "minecraftVersion": "26.2",
+  "minecraftVersion": "26.3",
   "memory": {
     "min": "2G",
     "max": "4G"

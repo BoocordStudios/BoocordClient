@@ -8,7 +8,7 @@ An independent Windows launcher for a Fabric-based Minecraft client.
 ## What it does
 
 - signs users in with Microsoft directly inside the launcher
-- installs Fabric for Minecraft `26.2` by default
+- installs Fabric for Minecraft `26.3` by default
 - keeps runtime and instance data in an isolated application-data directory
 - downloads mods and required dependencies through the Modrinth API
 - launches Minecraft through `minecraft-launcher-core`
