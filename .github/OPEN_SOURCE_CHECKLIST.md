@@ -16,11 +16,12 @@ must be able to make an informed decision before running an unsigned build.
 - [x] CI, CodeQL, dependency-review, and secret-scanning workflows use minimum
       permissions and pin actions to commit SHAs.
 - [x] `npm audit --package-lock-only --omit=dev` reports no unresolved high or
-      critical runtime risks. Status on 2026-12-27: **met** (0 findings).
+      critical runtime risks. Status on 2026-12-30: **met** (0 findings).
 - [x] `npm audit --package-lock-only --audit-level=high` reports no unresolved
       high or critical findings in the packaged Electron runtime or build
-      tooling. Status on 2026-12-27: **met** (5 moderate findings from
-      `semver` in the build tools). The build uses a `tar` 8.x override
+      tooling. Status on 2026-12-30: **met** (0 findings).
+      The build requires `semver` 7.8.6 or newer for 7.x dependencies
+      and uses a `tar` 8.x override
       until the upstream packages update their 7.x dependency ranges.
       `minimatch` 9.x/10.x in the `electron-builder` build tooling is
       overridden to 11.x; packaged file selection was verified to be
@@ -67,7 +68,7 @@ must be able to make an informed decision before running an unsigned build.
       certificate whose private key is never stored in the repository.
 - [x] The complete installer build generates SHA-256 checksums.
 - [x] A validated CycloneDX 1.6 SBOM with reproducible output was generated for
-      the current 1.0.7 build and included in the checksum file.
+      the current 1.0.8 build and included in the checksum file.
 - [ ] Update and download sources use HTTPS, verify the expected origin, and
       validate hashes or signatures before execution.
 - [x] The privacy notice explains Microsoft sign-in, Discord Rich Presence,
